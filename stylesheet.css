@@ -238,6 +238,9 @@ ul {
 /* Project pages */
 #project_stuff {
     padding: 20px;
+    background-color: #ffefa1;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
 }
 
 #project_name {
