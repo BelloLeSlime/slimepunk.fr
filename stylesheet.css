@@ -260,8 +260,6 @@ ul {
     background-color: #ffefa1;
     border-radius: 30px;
     margin: 5%;
-    image-rendering: crisp-edges;
-    image-rendering: pixelated;
 }
 
 #project_screenshots>h2 {
@@ -390,4 +388,11 @@ footer{
 
 .underline {
     text-decoration: underline;
+}
+
+/* Image en pixel art*/
+
+#pixel-art {
+    image-rendering: crisp-edges;
+    image-rendering: pixelated;
 }
